@@ -1,4 +1,3 @@
-* Get online player
 ```javascript
 api.getOnline(ip, port, function(error, result) {
     if(error) {
