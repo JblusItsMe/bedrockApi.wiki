@@ -1,4 +1,4 @@
-```
+```javascript
 api.getGame(ip, port, function(error, result) {
     if(error) {
         console.error('Error: ', error);
