@@ -7,3 +7,6 @@ api.getOnline(ip, port, function(error, result) {
     }
 });
 ```
+```
+Online Players:  873
+```
