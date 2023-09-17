@@ -7,3 +7,6 @@ api.getAckId(ip, port, function(error, result) {
     }
 });
 ```
+```
+AckID:  624
+```
