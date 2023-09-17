@@ -8,5 +8,5 @@ api.getGame(ip, port, function(error, result) {
 });
 ```
 ```
-Name:  §o§e§lN§6G§r§7: §cPlay Now!
+Game:  MCPE
 ```
