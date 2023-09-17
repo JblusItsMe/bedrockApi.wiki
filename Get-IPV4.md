@@ -1,0 +1,9 @@
+```javascript
+api.getIp(ip, port, function(error, result) {
+    if(error) {
+        console.error('Error: ', error);
+    } else {
+        console.log('Ip: ', result);
+    }
+});
+```
