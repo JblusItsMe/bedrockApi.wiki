@@ -1,4 +1,3 @@
-* Get clean name
 ```javascript
 api.getCleanName(ip, port, function(error, result) {
     if(error) {
