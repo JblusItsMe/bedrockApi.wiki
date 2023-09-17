@@ -7,3 +7,6 @@ api.getPingId(ip, port, function(error, result) {
     }
 });
 ```
+```
+Ping id:  Long { low: 326, high: 0, unsigned: false }
+```
