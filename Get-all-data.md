@@ -1,4 +1,3 @@
-* Get all data:
 ```javascript
 api.ping(ip, port, function(err, res) {
     if(err) {
