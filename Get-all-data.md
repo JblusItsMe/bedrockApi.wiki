@@ -7,6 +7,7 @@ api.ping(ip, port, function(err, res) {
     }
 });
 ```
+```
 > bedrockapi@1.0.0 getAll
 > node ./test/getAll.js
 
