@@ -7,3 +7,6 @@ api.getServerId(ip, port, function(error, result) {
     }
 });
 ```
+```
+Server id:  Long { low: -89382458, high: -1889079663, unsigned: false }
+```
