@@ -7,3 +7,6 @@ api.isOnline(ip, port, function(error, result) {
     }
 });
 ```
+```
+Is online?  true
+```
