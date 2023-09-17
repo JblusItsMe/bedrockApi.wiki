@@ -7,3 +7,6 @@ api.getCleanName(ip, port, function(error, result) {
     }
 });
 ```
+```
+Clean Name:  NG: Play Now!
+```
