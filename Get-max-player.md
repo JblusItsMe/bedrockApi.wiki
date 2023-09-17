@@ -7,3 +7,6 @@ api.getMaxOnline(ip, port, function(error, result) {
     }
 });
 ```
+```
+Max Players:  878
+```
