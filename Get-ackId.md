@@ -1,4 +1,3 @@
-* Get ackID:
 ```javascript
 api.getAckId(ip, port, function(error, result) {
     if(error) {
