@@ -1,4 +1,3 @@
-* Get max player online:
 ```javascript
 api.getMaxOnline(ip, port, function(error, result) {
     if(error) {
